@@ -1,0 +1,63 @@
+// ===============================
+// 📘 TypeScript Basic Type Examples
+// Author: Md Wasim
+// ===============================
+
+// 🔹 1. Primitive Types
+let username: string = "Wasim";
+let age: number = 12;
+let isActive: boolean = true;
+let nothingHere: null = null;
+let notDefined: undefined = undefined;
+
+console.log(username, age, isActive);
+
+// 🔹 2. Array
+let numbers: number[] = [10, 20, 30];
+let fruits: string[] = ["apple", "mango", "banana"];
+console.log(fruits);
+
+// 🔹 3. Tuple
+let person: [string, number, boolean];
+person = ["Wasim", 12, true];
+console.log(person);
+
+// 🔹 4. Union Types
+let id: string | number;
+id = 101;
+id = "A-202";
+console.log(id);
+
+// 🔹 5. Type Alias
+type Person = {
+  name: string;
+  age: number;
+  isStudent?: boolean; // optional property
+};
+
+const student: Person = {
+  name: "Wasim",
+  age: 12,
+};
+console.log(student);
+
+// 🔹 6. Enum (Enumeration)
+enum Role {
+  Admin = "ADMIN",
+  User = "USER",
+  Guest = "GUEST",
+}
+
+let userRole: Role = Role.Admin;
+console.log("Role:", userRole);
+
+// 🔹 7. Literal Types
+let statuss: "success" | "error" | "pending";
+statuss = "success";
+// status = "failed"; ❌ Error
+
+console.log("Status:", statuss);
+
+// ===============================
+// ✅ End of File
+// ===============================
